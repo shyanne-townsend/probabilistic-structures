@@ -1,0 +1,17 @@
+[project]
+name = "probstructs"
+version = "1.0.0"
+description = "Probabilistic data structures implemented from scratch with cross-language JSON serialization"
+requires-python = ">=3.10"
+authors = [{ name = "shyanne-townsend" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["probstructs"]
